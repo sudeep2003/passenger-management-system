@@ -1,4 +1,4 @@
-from models import passenger as passenger_model
+from models.passenger import passenger_model
 from utils.display import print_header, print_table, print_success, print_error, pause
 from utils.validators import is_valid_email, is_valid_phone
 

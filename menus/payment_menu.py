@@ -1,8 +1,8 @@
-from models import payment as payment_model
-from models import booking as booking_model
+from models.payment import payment_model, PAYMENT_MODES
+from models.booking import booking_model
 from utils.display import print_header, print_table, print_success, print_error, pause
 
-MODES = ("Cash", "Card", "UPI")
+MODES = PAYMENT_MODES
 
 
 def show_admin():

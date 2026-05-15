@@ -1,10 +1,10 @@
-from models import trip as trip_model
-from models import route as route_model
-from models import vehicle as vehicle_model
+from models.trip import trip_model, VALID_STATUSES
+from models.route import route_model
+from models.vehicle import vehicle_model
 from utils.display import print_header, print_table, print_success, print_error, pause
 from utils.validators import is_valid_date, is_positive_number
 
-STATUSES = ("Scheduled", "Running", "Completed", "Cancelled")
+STATUSES = VALID_STATUSES
 
 
 def show():

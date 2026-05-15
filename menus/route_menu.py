@@ -1,4 +1,4 @@
-from models import route as route_model
+from models.route import route_model
 from utils.display import print_header, print_table, print_success, print_error, pause
 from utils.validators import is_positive_number
 

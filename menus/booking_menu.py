@@ -1,5 +1,5 @@
-from models import booking as booking_model
-from models import trip as trip_model
+from models.booking import booking_model
+from models.trip import trip_model
 from utils.display import print_header, print_table, print_success, print_error, pause
 from utils.validators import is_positive_integer
 

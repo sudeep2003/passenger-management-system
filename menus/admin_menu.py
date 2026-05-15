@@ -1,8 +1,7 @@
 from menus import (passenger_menu, route_menu, vehicle_menu,
                     trip_menu, booking_menu, payment_menu, report_menu)
+from models.admin import admin_model
 from utils.display import print_header, print_error, print_success, pause
-from utils.helpers import hash_password
-from db.connection import get_connection
 
 
 def login():
@@ -10,17 +9,7 @@ def login():
     username = input("  Username: ").strip()
     password = input("  Password: ").strip()
 
-    conn = get_connection()
-    try:
-        cur = conn.cursor()
-        cur.execute(
-            "SELECT * FROM admins WHERE username = ? AND password_hash = ?",
-            (username, hash_password(password))
-        )
-        row = cur.fetchone()
-    finally:
-        conn.close()
-
+    row = admin_model.login(username, password)
     if not row:
         print_error("Invalid credentials.")
         pause()

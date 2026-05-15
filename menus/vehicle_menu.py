@@ -1,8 +1,6 @@
-from models import vehicle as vehicle_model
+from models.vehicle import vehicle_model, VEHICLE_TYPES
 from utils.display import print_header, print_table, print_success, print_error, pause
 from utils.validators import is_positive_integer
-
-VEHICLE_TYPES = ("Bus", "Car", "Van")
 
 
 def show():
